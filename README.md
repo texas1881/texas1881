@@ -56,7 +56,7 @@ I learn systems by taking them apart — reading the source, reproducing the beh
 | Project | Overview | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **Safe-Link** | Web-based URL security analysis system combining a PyTorch detection model with host & domain infrastructure inspection | `PHP` `PyTorch` `Security` | [Repository](https://github.com/texas1881/Safe-Link) |
-| **Güvercin** | Academic web security & vulnerability research covering XSS, SQL Injection, CSRF, API security, and session/token management | `AppSec` `Research` `Docs` | [Repository](https://github.com/texas1881/Guvercin) |
+| **Güvercin** | AI-assisted web security & vulnerability research covering XSS, SQL Injection, CSRF, API security, and session/token management | `AI` `AppSec` `Research` | [Repository](https://github.com/texas1881/Guvercin) |
 
 ### Web & Interactive Pages
 
